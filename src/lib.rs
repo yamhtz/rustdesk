@@ -1,4 +1,6 @@
 mod keyboard;
+/// Security utilities for input validation and command execution safety
+pub mod security;
 /// cbindgen:ignore
 pub mod platform;
 #[cfg(not(any(target_os = "android", target_os = "ios")))]
